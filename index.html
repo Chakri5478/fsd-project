@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grocery Estimator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <h1>🛒 Grocery Cost Estimator</h1>
+
+  <!-- INPUT -->
+  <div class="form">
+    <input type="text" id="item" placeholder="Item Name">
+    <input type="number" id="price" placeholder="Price">
+    <input type="number" id="qty" placeholder="Qty">
+    <button onclick="addItem()">Add</button>
+  </div>
+
+  <!-- TOTAL AT TOP -->
+  <div class="top-total" id="grandTotal">Total: ₹0</div>
+
+  <!-- MAIN CONTENT -->
+  <div class="content">
+    
+    <!-- LIST -->
+    <div class="list-section">
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th>Price</th>
+            <th>Qty</th>
+            <th>Total</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="list"></tbody>
+      </table>
+    </div>
+
+    <!-- PIE CHART -->
+    <div class="chart-section">
+      <canvas id="chart"></canvas>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
